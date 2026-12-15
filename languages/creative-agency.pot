@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Creative Agency 1.0.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/creative-agency-blocks\n"
+"Project-Id-Version: Creative Agency 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/creative-agency\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-24T19:29:43+00:00\n"
+"POT-Creation-Date: 2026-12-15T11:00:47+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: creative-agency\n"
@@ -136,12 +136,13 @@ msgid "That form had been open a while and expired. Please send it again."
 msgstr ""
 
 #. translators: %s: site name.
-#: inc/contact-form.php:335
+#: inc/contact-form.php:340
 #, php-format
 msgid "[%s] New project message"
 msgstr ""
 
 #: inc/front-page-setup.php:36
+#: inc/starter-screen.php:215
 msgid "Home"
 msgstr ""
 
@@ -150,6 +151,7 @@ msgid "About"
 msgstr ""
 
 #: inc/front-page-setup.php:46
+#: inc/starter-content.php:212
 msgid "Work"
 msgstr ""
 
@@ -178,10 +180,11 @@ msgid "Blog"
 msgstr ""
 
 #: inc/front-page-setup.php:81
+#: inc/starter-content.php:214
 msgid "Contact"
 msgstr ""
 
-#: inc/front-page-setup.php:406
+#: inc/front-page-setup.php:409
 msgid "Primary"
 msgstr ""
 
@@ -192,6 +195,698 @@ msgstr ""
 
 #: inc/scheme.php:97
 msgid "Switch to light mode"
+msgstr ""
+
+#: inc/starter-content.php:9
+msgid "Brand studio"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "Identities with a point of view"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "Naming, visual identity and the everyday tools a small team needs to keep a brand consistent."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Start a brief"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "From a name to a system"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "We interview the people closest to the work, sketch two visual directions and test the strongest one on a launch campaign."
+msgstr ""
+
+#: inc/starter-content.php:19
+#: inc/starter-content.php:145
+#: inc/starter-content.php:169
+msgid "Harrow"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Editorial identity and printed matter"
+msgstr ""
+
+#: inc/starter-content.php:20
+#: inc/starter-content.php:45
+#: inc/starter-content.php:94
+#: inc/starter-content.php:146
+msgid "Arcade"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Digital brand system"
+msgstr ""
+
+#: inc/starter-content.php:21
+#: inc/starter-content.php:96
+#: inc/starter-content.php:121
+#: inc/starter-content.php:144
+msgid "Whisk"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Packaging and art direction"
+msgstr ""
+
+#: inc/starter-content.php:24
+#: inc/starter-content.php:78
+#: inc/starter-content.php:125
+#: inc/starter-content.php:150
+#: inc/starter-content.php:175
+msgid "An amber glass dropper bottle with a blank white label, standing on a stone block"
+msgstr ""
+
+#: inc/starter-content.php:25
+#: inc/starter-content.php:128
+#: inc/starter-content.php:151
+#: inc/starter-content.php:174
+#: inc/starter-content.php:204
+msgid "Two designers planning a project on a wall of sticky notes"
+msgstr ""
+
+#: inc/starter-content.php:26
+#: inc/starter-content.php:50
+#: inc/starter-content.php:51
+#: inc/starter-content.php:99
+#: inc/starter-content.php:101
+#: inc/starter-content.php:152
+msgid "A phone with a neon lock screen lying on a white games console"
+msgstr ""
+
+#: inc/starter-content.php:27
+#: inc/starter-content.php:102
+#: inc/starter-content.php:127
+#: inc/starter-content.php:149
+msgid "A hand holding up a rainbow-coloured whisk dipped in meringue"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:76
+#: inc/starter-content.php:104
+#: inc/starter-content.php:178
+#: inc/starter-content.php:199
+msgid "A design team gathered around a table of sketches"
+msgstr ""
+
+#: inc/starter-content.php:29
+#: inc/starter-content.php:75
+#: inc/starter-content.php:154
+msgid "A tidy desk with a laptop and a tablet side by side under a lamp"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Digital product"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "Less friction on the small screen"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "We design and test mobile products with the people who use them, from first prototype to launch."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Plan a sprint"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "Five days to a prototype"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "We map the hardest task on Monday. By Friday a working prototype is in front of customers and the next decisions are documented."
+msgstr ""
+
+#: inc/starter-content.php:44
+#: inc/starter-content.php:95
+#: inc/starter-content.php:171
+msgid "Pocket"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Mobile onboarding"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Interaction design"
+msgstr ""
+
+#: inc/starter-content.php:46
+#: inc/starter-content.php:69
+#: inc/starter-content.php:120
+#: inc/starter-content.php:170
+msgid "Nookdesk"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Workspace dashboard"
+msgstr ""
+
+#: inc/starter-content.php:49
+#: inc/starter-content.php:100
+#: inc/starter-content.php:177
+#: inc/starter-content.php:202
+msgid "A hand holding a phone with a travel app open, over a laptop keyboard"
+msgstr ""
+
+#: inc/starter-content.php:52
+#: inc/starter-content.php:74
+#: inc/starter-content.php:126
+#: inc/starter-content.php:176
+msgid "A white desk with a laptop and a tablet set up in the bright corner of an office"
+msgstr ""
+
+#: inc/starter-content.php:53
+#: inc/starter-content.php:79
+#: inc/starter-content.php:129
+#: inc/starter-content.php:153
+#: inc/starter-content.php:201
+msgid "A designer in glasses smiling at the studio table, a colleague and a laptop beside him"
+msgstr ""
+
+#: inc/starter-content.php:54
+#: inc/starter-content.php:77
+#: inc/starter-content.php:179
+#: inc/starter-content.php:203
+msgid "A meeting around a monitor on a wall covered in sticky notes"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Interior design"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "Rooms that earn their keep"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "Space planning and considered materials for studios, small offices and places to meet."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Book a consultation"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "Start with a floor plan"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "We measure the room and trace how people move through it. A material palette and a scaled furniture plan follow the first visit."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Flexible workstations"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "The drawing room"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Shared studio layout"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Workshop"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Meeting space and lighting"
+msgstr ""
+
+#: inc/starter-content.php:84
+msgid "Campaign agency"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "Put the launch in motion"
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "Concepts, art direction and production for campaigns that travel from a phone screen to the street."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Pitch a launch"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Make a test campaign"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "We put the concept in three real placements before committing to production. Feedback shapes the shoot list and rollout calendar."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Launch film and social cutdowns"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Paid social series"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Seasonal campaign"
+msgstr ""
+
+#: inc/starter-content.php:103
+#: inc/starter-content.php:124
+#: inc/starter-content.php:200
+msgid "The team at a long white table, working on their laptops"
+msgstr ""
+
+#: inc/starter-content.php:109
+msgid "Independent designer"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "A second pair of hands for design"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "Work directly with a designer on digital experiences, printed pieces and the identity that connects them."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Discuss availability"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "Working together"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "Send a short outline and your deadline. I reserve a project window, share a working file and walk you through each revision."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Field notes"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Book and cover design"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Web direction"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Illustration and labels"
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Packaging studio"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "A better first impression on the shelf"
+msgstr ""
+
+#: inc/starter-content.php:136
+msgid "Packaging systems for food, home and personal care brands, tested at full scale before print."
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Request a mockup"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "From dieline to shelf"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "We fold a paper prototype, test the label hierarchy across flavors and send press-ready artwork with production notes."
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Food packaging"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Paper stock and finishes"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Retail launch assets"
+msgstr ""
+
+#: inc/starter-content.php:159
+msgid "Web studio"
+msgstr ""
+
+#: inc/starter-content.php:160
+msgid "Websites your team can run"
+msgstr ""
+
+#: inc/starter-content.php:161
+msgid "We build editorial websites, component libraries and practical guides for the people publishing every day."
+msgstr ""
+
+#: inc/starter-content.php:162
+msgid "Scope a website"
+msgstr ""
+
+#: inc/starter-content.php:163
+msgid "Content before code"
+msgstr ""
+
+#: inc/starter-content.php:164
+msgid "A working content model and two real articles come first. We build the templates around those stories and rehearse the first update with your team."
+msgstr ""
+
+#: inc/starter-content.php:169
+msgid "Publishing platform"
+msgstr ""
+
+#: inc/starter-content.php:170
+msgid "Product marketing site"
+msgstr ""
+
+#: inc/starter-content.php:171
+msgid "Responsive storefront"
+msgstr ""
+
+#: inc/starter-content.php:184
+msgid "Strategy collective"
+msgstr ""
+
+#: inc/starter-content.php:185
+msgid "Find the question worth solving"
+msgstr ""
+
+#: inc/starter-content.php:186
+msgid "A small research team for organizations planning a new service, a new audience or a change of direction."
+msgstr ""
+
+#: inc/starter-content.php:187
+msgid "Arrange a workshop"
+msgstr ""
+
+#: inc/starter-content.php:188
+msgid "Inside a discovery week"
+msgstr ""
+
+#: inc/starter-content.php:189
+msgid "We listen to customers, map the journey and bring decision makers together for a working session with a clear owner for each experiment."
+msgstr ""
+
+#: inc/starter-content.php:194
+msgid "Open brief"
+msgstr ""
+
+#: inc/starter-content.php:194
+msgid "Customer interviews"
+msgstr ""
+
+#: inc/starter-content.php:195
+msgid "Studio table"
+msgstr ""
+
+#: inc/starter-content.php:195
+msgid "Facilitated workshops"
+msgstr ""
+
+#: inc/starter-content.php:196
+msgid "Next release"
+msgstr ""
+
+#: inc/starter-content.php:196
+msgid "Service prototyping"
+msgstr ""
+
+#: inc/starter-content.php:213
+msgid "Process"
+msgstr ""
+
+#: inc/starter-content.php:215
+msgid "Project"
+msgstr ""
+
+#: inc/starter-content.php:216
+msgid "Send a short brief with your audience, timing and budget range. We will suggest a first conversation."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:224
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
 msgstr ""
 
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.
