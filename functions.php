@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CREATIVE_AGENCY_VERSION', '1.1.0' );
+define( 'CREATIVE_AGENCY_VERSION', '1.1.1' );
 
 /**
  * Theme supports.
@@ -211,3 +211,5 @@ require get_parent_theme_file_path( 'inc/starter-content.php' );
 require get_parent_theme_file_path( 'inc/starter-layouts.php' );
 require get_parent_theme_file_path( 'inc/starter-setup.php' );
 require get_parent_theme_file_path( 'inc/starter-screen.php' );
+
+require get_parent_theme_file_path( 'inc/showcase.php' );

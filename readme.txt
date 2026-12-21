@@ -4,7 +4,7 @@ Contributors: colorlib
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: portfolio, blog, full-site-editing, block-patterns, block-styles, template-editing, wide-blocks, accessibility-ready, translation-ready, custom-colors, custom-menu, custom-logo, featured-images, threaded-comments, one-column, two-columns, right-sidebar, sticky-post, theme-options
@@ -176,6 +176,9 @@ https://www.pexels.com/license/.
   https://web.archive.org/web/20220811094218/https://unsplash.com/photos/MUZFKa_mttU
 
 == Changelog ==
+
+= 1.1.1 =
+* Add Appearance → Share your site. Administrators can opt in to a private Colorlib review, check status and withdraw without a plugin.
 
 = 1.1.0 =
 * Add 8 guided starter designs, full and one-page imports, personalized previews, native navigation, page editing links and guarded Undo.
